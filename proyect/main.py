@@ -7,9 +7,6 @@ def recibir_carpeta(carpeta):
         for archivo in ruta.iterdir():
             if archivo.is_file() and archivo.suffix.lower() == ".pdf":
                 mover_archivo(ruta, archivo)
-
-        else:
-            print("Nada que mover")
     else:
         print("Carpeta No existe")
 
